@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "shop": "商城",
+    "points": "我的积分",
+    "orders": "兑换记录",
+    "admin": "管理后台",
+    "logout": "退出登录"
+  },
+  "login": {
+    "title": "员工登录",
+    "adminTitle": "管理员登录",
+    "username": "账号",
+    "password": "密码",
+    "submit": "登录",
+    "usernamePlaceholder": "请输入账号",
+    "passwordPlaceholder": "请输入密码",
+    "failed": "账号或密码错误"
+  },
+  "product": {
+    "title": "产品列表",
+    "name": "产品名称",
+    "price": "积分价格",
+    "inventory": "库存",
+    "category": "分类",
+    "description": "产品描述",
+    "outOfStock": "缺货",
+    "inStock": "有货",
+    "redeem": "立即兑换",
+    "allCategories": "全部",
+    "search": "搜索产品",
+    "searchPlaceholder": "输入关键词搜索",
+    "noProducts": "暂无产品"
+  },
+  "points": {
+    "balance": "可用积分",
+    "history": "积分明细",
+    "changeType": {
+      "grant": "发放",
+      "deduct": "扣除",
+      "redeem": "兑换消耗"
+    },
+    "expired": "已过期",
+    "amount": "积分数量",
+    "expiryDate": "有效期至",
+    "reason": "操作原因",
+    "noRecords": "暂无积分记录"
+  },
+  "order": {
+    "title": "兑换记录",
+    "success": "兑换成功",
+    "successMessage": "兑换成功！订单编号：",
+    "productName": "产品名称",
+    "pointsCost": "消耗积分",
+    "createdAt": "兑换时间",
+    "status": "订单状态",
+    "noOrders": "暂无兑换记录",
+    "statusPending": "待处理"
+  },
+  "shipping": {
+    "title": "收货信息",
+    "name": "收货人姓名",
+    "phone": "手机号",
+    "address": "收货地址",
+    "namePlaceholder": "请输入收货人姓名",
+    "phonePlaceholder": "请输入手机号",
+    "addressPlaceholder": "请输入详细收货地址",
+    "submit": "确认兑换"
+  },
+  "admin": {
+    "dashboard": "管理后台",
+    "products": "产品管理",
+    "categories": "分类管理",
+    "points": "积分管理",
+    "employees": "员工管理",
+    "pointsRecords": "积分记录"
+  },
+  "employee": {
+    "username": "用户名",
+    "name": "姓名",
+    "email": "邮箱",
+    "status": "账号状态",
+    "active": "启用",
+    "inactive": "停用",
+    "create": "新增员工",
+    "edit": "编辑员工",
+    "resetPassword": "重置密码",
+    "newPassword": "新密码",
+    "usernameDuplicate": "用户名已存在"
+  },
+  "error": {
+    "insufficientPoints": "积分余额不足",
+    "outOfStock": "产品库存不足",
+    "invalidForm": "请检查表单填写是否完整",
+    "invalidPrice": "积分价格必须大于零",
+    "invalidInventory": "库存数量不能为负数",
+    "invalidAmount": "积分数量必须大于零",
+    "serverError": "服务器错误，请稍后重试",
+    "networkError": "网络错误，请检查连接",
+    "unauthorized": "请先登录",
+    "forbidden": "权限不足"
+  },
+  "common": {
+    "confirm": "确认",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "add": "新增",
+    "enable": "启用",
+    "disable": "停用",
+    "status": "状态",
+    "action": "操作",
+    "loading": "加载中...",
+    "noData": "暂无数据"
+  }
+}

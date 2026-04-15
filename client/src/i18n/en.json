@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "points": "My Points",
+    "orders": "Order History",
+    "admin": "Admin",
+    "logout": "Logout"
+  },
+  "login": {
+    "title": "Employee Login",
+    "adminTitle": "Admin Login",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Login",
+    "usernamePlaceholder": "Enter username",
+    "passwordPlaceholder": "Enter password",
+    "failed": "Invalid username or password"
+  },
+  "product": {
+    "title": "Product List",
+    "name": "Product Name",
+    "price": "Points Price",
+    "inventory": "Inventory",
+    "category": "Category",
+    "description": "Description",
+    "outOfStock": "Out of Stock",
+    "inStock": "In Stock",
+    "redeem": "Redeem Now",
+    "allCategories": "All",
+    "search": "Search Products",
+    "searchPlaceholder": "Enter keyword to search",
+    "noProducts": "No products available"
+  },
+  "points": {
+    "balance": "Available Points",
+    "history": "Points History",
+    "changeType": {
+      "grant": "Granted",
+      "deduct": "Deducted",
+      "redeem": "Redeemed"
+    },
+    "expired": "Expired",
+    "amount": "Points Amount",
+    "expiryDate": "Expiry Date",
+    "reason": "Reason",
+    "noRecords": "No points records"
+  },
+  "order": {
+    "title": "Order History",
+    "success": "Redemption Successful",
+    "successMessage": "Redemption successful! Order ID: ",
+    "productName": "Product Name",
+    "pointsCost": "Points Cost",
+    "createdAt": "Redeemed At",
+    "status": "Status",
+    "noOrders": "No orders yet",
+    "statusPending": "Pending"
+  },
+  "shipping": {
+    "title": "Shipping Information",
+    "name": "Recipient Name",
+    "phone": "Phone Number",
+    "address": "Shipping Address",
+    "namePlaceholder": "Enter recipient name",
+    "phonePlaceholder": "Enter phone number",
+    "addressPlaceholder": "Enter detailed shipping address",
+    "submit": "Confirm Redemption"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "products": "Product Management",
+    "categories": "Category Management",
+    "points": "Points Management",
+    "employees": "Employee Management",
+    "pointsRecords": "Points Records"
+  },
+  "employee": {
+    "username": "Username",
+    "name": "Name",
+    "email": "Email",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "create": "Add Employee",
+    "edit": "Edit Employee",
+    "resetPassword": "Reset Password",
+    "newPassword": "New Password",
+    "usernameDuplicate": "Username already exists"
+  },
+  "error": {
+    "insufficientPoints": "Insufficient points balance",
+    "outOfStock": "Product is out of stock",
+    "invalidForm": "Please check all required fields",
+    "invalidPrice": "Points price must be greater than zero",
+    "invalidInventory": "Inventory cannot be negative",
+    "invalidAmount": "Points amount must be greater than zero",
+    "serverError": "Server error, please try again later",
+    "networkError": "Network error, please check your connection",
+    "unauthorized": "Please login first",
+    "forbidden": "Insufficient permissions"
+  },
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "enable": "Enable",
+    "disable": "Disable",
+    "status": "Status",
+    "action": "Action",
+    "loading": "Loading...",
+    "noData": "No data"
+  }
+}
